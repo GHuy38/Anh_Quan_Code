@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/includes/header.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/cart/CheckoutController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/includes/navbar.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/admin/DeleteController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/main/MainController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/user/UserDAO.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/user/UserError.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/index.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/auth/LoginController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/login.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/cart/RemoveController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/admin.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/product/DetailController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/auth/RegisterController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/createUser.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/cart/EditController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/shopping/OrderDAO.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/cart/AddController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/register.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/shopping.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/shopping/ProductDAO.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/viewCart.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/admin/SearchController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/admin/CreateController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/product/ShoppingController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/productDetail.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/utils/DBUtils.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/auth/LogoutController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/shopping/Product.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/web/admin_login.jsp</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/shopping/Cart.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/controllers/admin/UpdateController.java</file>
+            <file>file:/C:/Users/anhqu/OneDrive/Desktop/PE_PRJ301_LUYENDE/NutriFlow/src/java/user/UserDTO.java</file>
+        </group>
+    </open-files>
+</project-private>
